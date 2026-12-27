@@ -8,7 +8,7 @@
 | Автор | Нордукян Рафаэль Арамаисович |
 | Группа | ИТ-5 |
 | Репозиторий | https://github.com/rphhhhh/finance-cli |
-| Дата сдачи | ______ |
+| Дата сдачи | 28.12.2026 |
 | Версия | 1.0.0 |
 
 ## 2. Описание предметной области
@@ -243,5 +243,16 @@ python main.py -i data/input.csv -o data/output.json -m stats -v
 
 ## Приложение В. История коммитов
 ```
-(вставить вывод: git log --graph --oneline --all)
+* 7d991d0 (HEAD -> main) docs: add readme and report
+*   d7b4584 merge: feature/quality
+|\
+| * 2e51f68 (feature/quality) perf: add profiling and CI workflow
+| * 77cab54 test: add unit tests
+|/
+*   3071418 merge: feature/core
+|\
+| * e7b0baa (feature/core) feat: add command line interface
+| * 28be0d0 feat: add finance tracker core
+|/
+* 5112683 chore: init project
 ```
